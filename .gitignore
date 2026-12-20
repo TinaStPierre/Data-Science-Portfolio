@@ -1,0 +1,8 @@
+﻿.env
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+.streamlit/
+*.DS_Store
