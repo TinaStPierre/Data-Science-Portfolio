@@ -21,14 +21,12 @@ ag-corpus/current/), **AWS Glue**, and **Amazon Athena** (portfolio_lakehouse.hc
 - **User Interface:** Local **Streamlit** chat app (pp.py) with starter prompts and expandable **View Retrieved Sources** citations (filename, relevance score, and chunk excerpt)
 
 ## Project Structure
-\\\	ext
+```text
 ├── .env.example          # Template for required environment variables
 ├── .gitignore            # Keeps .env and local caches out of Git
 ├── app.py                # Streamlit RAG chat interface
 ├── requirements.txt      # Python dependencies
 └── README.md             # Project documentation
-
-- [Architecture & Build Log (AWS Lakehouse, Validation & Python EDA)](docs/architecture_and_build_log.md)
 \\\
 
 ## Quick Start (Run Locally)
