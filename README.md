@@ -34,6 +34,7 @@ ag-corpus/current/), **AWS Glue**, and **Amazon Athena** (portfolio_lakehouse.hc
 
 ## Documentation
 - [Architecture & Build Log (AWS Lakehouse, Validation & Python EDA)](docs/architecture_and_build_log.md)
+- [AI Agent Build Log (Bedrock KB, Gemini Routing & Streamlit)](docs/ai_agent_build_log.md)
 
 ## Quick Start (Run Locally)
 
