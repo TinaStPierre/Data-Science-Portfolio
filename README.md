@@ -5,8 +5,17 @@ An executive analytics portfolio project pairing a multi-state Tableau encounter
 ## Headline Empirical Finding
 Shorter initial visits (**0–29 mins**) do **not** drive higher <10-day return rates. Across **CT**, **MA**, and **RI**, repeat return rates peak in longer duration buckets (**30–44 mins** and **45+ mins**).
 
+## Interactive Dashboard (Tableau Public)
+
+Explore the full multi-state encounter-duration visuals and `FIXED` LOD calculations directly on Tableau Public:
+
+[![CT, MA & RI Encounter Dashboard](tableau/Initial Visit Duration vs. Repeat Return Rates Across CT, MA & RI _ 2020–2026.png)](https://public.tableau.com/views/TSPPortfolio_tableau/InitialVisitDurationvs_RepeatReturnRatesAcrossCTMARI20202026?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+- [Open the live dashboard on Tableau Public](https://public.tableau.com/views/TSPPortfolio_tableau/InitialVisitDurationvs_RepeatReturnRatesAcrossCTMARI20202026?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 ## Architecture Overview
-- **Data Generation & Lakehouse:** Synthea synthetic encounter data → **Amazon S3** (ag-corpus/current/), **AWS Glue**, and **Amazon Athena** (portfolio_lakehouse.hc_encounter_analytics_gold)
+- **Data Generation & Lakehouse:** Synthea synthetic encounter data → **Amazon S3** (
+ag-corpus/current/), **AWS Glue**, and **Amazon Athena** (portfolio_lakehouse.hc_encounter_analytics_gold)
 - **Retrieval Layer:** **Amazon Bedrock Managed Knowledge Base** (NOVEAD2NPG, us-east-1) queried via oto3 using managedSearchConfiguration
 - **Generation Layer:** **Google Gemini** (gemini-3.5-flash-lite via google-genai, with automatic interactions.create fallback if needed)
 - **User Interface:** Local **Streamlit** chat app (pp.py) with starter prompts and expandable **View Retrieved Sources** citations (filename, relevance score, and chunk excerpt)
@@ -45,7 +54,8 @@ python -m streamlit run app.py
 Your browser will open automatically to http://localhost:8501.
 
 ## Grounded Knowledge Base Corpus
-The Bedrock Knowledge Base indexes four curated Markdown artifacts (plus companion .metadata.json sidecars) stored in S3 under ag-corpus/current/:
+The Bedrock Knowledge Base indexes four curated Markdown artifacts (plus companion .metadata.json sidecars) stored in S3 under 
+ag-corpus/current/:
 - executive_summary.md — Headline findings and stakeholder takeaways
 - state_and_bucket_metrics.md — State-level (CT, MA, RI) and duration-bucket return metrics
 - methodology_and_lods.md — Tableau FIXED Level of Detail (LOD) logic and aggregation methodology
